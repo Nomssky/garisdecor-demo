@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GARIS Decoration — Dekorasi Pernikahan Bandung (Concept Demo)</title>
+<meta name="description" content="Konsep website portofolio dan inquiry booking untuk GARIS Decoration, dekorasi pernikahan di Bandung. Bukan situs resmi.">
+<meta name="theme-color" content="#171614">
+<meta property="og:title" content="GARIS Decoration — Dekorasi Pernikahan Bandung (Concept Demo)">
+<meta property="og:description" content="Portofolio dekorasi pernikahan GARIS Decoration, Bandung. Concept demo, not the official website of GARIS Decoration.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171614'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23F4F0EA'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hero.webp" as="image" type="image/webp">
+<style>
+@font-face{font-family:"Italiana";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/italiana.woff2") format("woff2");}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url("assets/fonts/archivo.woff2") format("woff2");}
+:root{
+  --paper:#F4F0EA; --paper-2:#ECE6DC; --ink:#161513; --body:#2C2925; --muted:#5C574E;
+  --bronze:#7A5A34; --bronze-dark:#644827; --dark:#171614; --dark-2:#201F1C;
+  --cream:#F1ECE3; --sand:#D3B183; --line:rgba(22,21,19,.18); --line-soft:rgba(22,21,19,.1);
+  --line-dark:rgba(241,236,227,.22);
+  --display:"Italiana",Georgia,"Times New Roman",serif; --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1240px; --sect:clamp(56px,7.5vw,104px);
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.65;}
+img{display:block;max-width:100%;height:auto;}
+a{color:var(--bronze);text-underline-offset:3px;}
+h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--ink);margin:0;line-height:1.04;letter-spacing:.005em;}
+p{margin:0;}
+[hidden]{display:none !important;}
+.wrap{width:min(100% - 44px,var(--wrap));margin-inline:auto;}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px;}
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--ink);color:var(--cream);padding:12px 18px;font-weight:600;text-decoration:none;}
+.skip:focus{top:0;}
+.kicker{margin-bottom:14px;font-size:.7rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze);}
+.kicker--light{color:var(--sand);}
+.h2{font-size:clamp(2.4rem,5vw,4.1rem);line-height:1.02;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border:1px solid transparent;border-radius:0;font-family:var(--sans);font-size:.78rem;font-weight:600;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s;}
+.btn--dark{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+.btn--dark:hover{background:var(--bronze-dark);border-color:var(--bronze-dark);color:#fff;}
+.btn--light{background:var(--cream);color:var(--ink);border-color:var(--cream);}
+.btn--light:hover{background:#fff;color:var(--ink);}
+.btn--ghost{border-color:rgba(241,236,227,.65);color:var(--cream);background:rgba(23,22,20,.18);}
+.btn--ghost:hover{background:rgba(241,236,227,.16);}
+.btn--outline-dark{border-color:rgba(22,21,19,.45);color:var(--ink);background:transparent;}
+.btn--outline-dark:hover{background:var(--ink);color:var(--cream);}
+.btn--full{width:100%;}
+#karya,#layanan,#booking,#kontak{scroll-margin-top:88px;}
+.arrow{font-size:1em;line-height:1;letter-spacing:0;}
+
+/* Demo bar */
+.demo-bar{position:relative;z-index:70;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px 10px;padding:9px 16px;background:#0E0E0D;color:#E9E3D9;font-size:.75rem;line-height:1.5;text-align:center;}
+.demo-bar strong{display:inline-block;padding:1px 8px;border:1px solid var(--sand);color:var(--sand);font-size:.64rem;font-weight:600;letter-spacing:.2em;}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:60;background:rgba(244,240,234,.95);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px;padding-block:10px;}
+.brand{display:inline-flex;flex-direction:column;justify-content:center;min-height:50px;color:var(--ink);text-decoration:none;line-height:1;}
+.brand strong{font-family:var(--display);font-weight:400;font-size:1.95rem;letter-spacing:.18em;}
+.brand small{margin-top:5px;font-size:.56rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);}
+.site-nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,32px);}
+.site-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.73rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s;}
+.site-nav a:hover{color:var(--bronze);border-color:var(--bronze);}
+.site-nav .nav-cta{min-height:46px;padding:0 20px;background:var(--ink);border:1px solid var(--ink);color:var(--cream);letter-spacing:.12em;}
+.site-nav .nav-cta:hover{background:var(--bronze-dark);border-color:var(--bronze-dark);color:#fff;}
+.menu-btn{display:none;align-items:center;gap:10px;min-height:46px;padding:0 15px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;}
+.menu-btn i{display:block;width:16px;height:1.5px;background:currentColor;margin:2px 0;}
+
+/* Hero */
+.hero{padding-top:clamp(14px,2vw,24px);}
+.hero__media{position:relative;min-height:clamp(500px,72vh,720px);overflow:hidden;background:var(--dark);}
+.hero__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 48%;}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,12,.54) 0%,rgba(14,14,12,.4) 34%,rgba(14,14,12,.78) 68%,rgba(14,14,12,.95) 100%),linear-gradient(90deg,rgba(14,14,12,.62) 0%,rgba(14,14,12,.14) 68%);}
+.hero__content{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:clamp(26px,5vw,56px) clamp(20px,4.5vw,56px) clamp(28px,4.5vw,54px);color:var(--cream);}
+.hero__content .kicker{margin-bottom:14px;text-shadow:0 1px 12px rgba(10,9,8,.8);}
+.hero h1{max-width:17ch;color:#FBF8F1;font-size:clamp(2.7rem,5.9vw,5.4rem);line-height:1.01;text-shadow:0 2px 18px rgba(10,9,8,.35);}
+.hero__lead{max-width:52ch;margin-top:16px;font-size:clamp(.95rem,1.2vw,1.04rem);line-height:1.75;color:#EFE9DF;text-shadow:0 1px 12px rgba(10,9,8,.5);}
+.hero__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
+.hero__scroll{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);text-decoration:none;}
+.hero__scroll:hover{color:#fff;}
+
+/* Manifesto strip */
+.manifesto{border-bottom:1px solid var(--line);}
+.manifesto__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,5vw,72px);padding-block:clamp(30px,4vw,46px);align-items:start;}
+.manifesto__title{font-family:var(--display);font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.12;color:var(--ink);}
+.manifesto__title em{font-style:normal;color:var(--bronze);}
+.manifesto__meta{margin-top:10px;font-size:.68rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);}
+.manifesto__copy p + p{margin-top:12px;font-size:.94rem;line-height:1.8;color:var(--body);}
+
+/* Works */
+.works{padding-block:var(--sect);}
+.works__head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:20px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px);}
+.works__head p{font-size:.95rem;line-height:1.8;color:var(--muted);}
+.works__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,4vw,52px) clamp(18px,2.6vw,34px);}
+.work{margin:0;}
+.work__linkwrap{display:block;overflow:hidden;background:var(--paper-2);}
+.work__linkwrap img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1);}
+.work:hover .work__linkwrap img{transform:scale(1.035);}
+.work figcaption{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;padding-top:14px;border-top:1px solid var(--ink);margin-top:14px;}
+.work__no{font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--bronze);padding-top:6px;}
+.work h3{font-size:clamp(1.65rem,2.5vw,2.15rem);line-height:1.1;}
+.work p{margin-top:5px;font-size:.77rem;line-height:1.65;color:var(--muted);}
+.works__note{margin-top:26px;font-size:.74rem;line-height:1.65;color:var(--muted);}
+
+/* Detail */
+.details{padding-block:var(--sect);background:var(--dark);color:var(--cream);}
+.details__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:clamp(26px,4vw,42px);}
+.details h2{color:var(--cream);}
+.details__head p{max-width:44ch;font-size:.92rem;line-height:1.8;color:rgba(241,236,227,.78);}
+.details__grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(14px,2vw,26px);}
+.detail{margin:0;}
+.detail img{width:100%;object-fit:cover;background:var(--dark-2);}
+.detail--tall img{aspect-ratio:4/5;object-position:50% 30%;}
+.detail figcaption{display:flex;justify-content:space-between;gap:10px;padding-top:9px;font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);}
+.detail figcaption span{color:rgba(241,236,227,.55);font-weight:500;}
+.details__side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,26px);align-content:start;}
+.details__side .detail--wide{grid-column:1/-1;}
+.details__side .detail--wide img{aspect-ratio:16/8;}
+.details__side .detail:not(.detail--wide) img{aspect-ratio:1/1;}
+
+/* Services */
+.services{padding-block:var(--sect);}
+.services__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:start;}
+.services__intro p{max-width:46ch;margin-top:16px;font-size:.94rem;line-height:1.8;color:var(--muted);}
+.services__note{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;font-size:.8rem;font-weight:600;color:var(--bronze);}
+.service-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);}
+.service-list li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--line);}
+.service-list b{font-family:var(--display);font-size:1.35rem;font-weight:400;line-height:1.2;color:var(--bronze);}
+.service-list h3{font-size:1.55rem;line-height:1.18;}
+.service-list p{margin-top:5px;font-size:.88rem;line-height:1.7;color:var(--muted);}
+.scope{margin-top:16px;font-size:.76rem;line-height:1.7;color:var(--muted);}
+
+/* Booking */
+.booking{padding-block:var(--sect);background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.booking__grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(30px,5vw,72px);align-items:start;}
+.booking__copy > p{margin-top:14px;max-width:48ch;font-size:.95rem;line-height:1.8;color:var(--body);}
+.b-steps{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--ink);}
+.b-steps li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line);}
+.b-steps b{font-family:var(--display);font-size:1.35rem;font-weight:400;line-height:1.2;color:var(--bronze);}
+.b-steps h3{font-size:1.3rem;line-height:1.25;}
+.b-steps p{margin-top:4px;font-size:.86rem;line-height:1.7;color:var(--muted);}
+.b-contact{margin-top:24px;padding-top:18px;border-top:1px solid var(--ink);font-size:.86rem;line-height:1.8;}
+.b-contact strong{display:block;font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);}
+.b-contact a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);}
+.b-contact a:hover{color:var(--bronze);}
+.form-card{background:var(--paper);border:1px solid var(--ink);padding:clamp(20px,3vw,34px);}
+.form-card h3{font-size:clamp(1.9rem,3vw,2.4rem);}
+.form-card > p{margin-top:8px;font-size:.86rem;line-height:1.7;color:var(--muted);}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px;}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0;}
+.field--full{grid-column:1/-1;}
+.field label{font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);}
+.field label small{font-weight:500;letter-spacing:.04em;color:var(--muted);text-transform:none;}
+.field input,.field select,.field textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid rgba(22,21,19,.42);border-radius:0;background:#FBF8F3;color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.4;}
+.field textarea{min-height:104px;resize:vertical;}
+.field input::placeholder,.field textarea::placeholder{color:#6B655B;}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:3px solid var(--bronze);outline-offset:1px;border-color:var(--bronze);}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px;}
+.form-direct{display:inline-flex;align-items:center;min-height:44px;font-size:.76rem;font-weight:600;letter-spacing:.06em;color:var(--bronze);}
+.booking-result{margin-top:20px;padding:18px;border:1px solid var(--ink);background:#FBF8F3;}
+.booking-result h4{margin:0;font-family:var(--display);font-size:1.45rem;font-weight:400;color:var(--ink);}
+.booking-result h4:focus{outline:none;}
+.booking-preview{margin-top:10px;padding:12px 14px;border:1px dashed rgba(22,21,19,.32);background:var(--paper);font-size:.84rem;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink);}
+.result-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;}
+.copy-btn{min-height:46px;padding:10px 18px;border:1px solid rgba(22,21,19,.45);background:transparent;color:var(--ink);font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;}
+.copy-btn:hover{background:var(--ink);color:var(--cream);}
+.copy-status{margin-top:8px;min-height:1.4em;font-size:.78rem;color:var(--muted);}
+.form-note{margin-top:14px;font-size:.73rem;line-height:1.65;color:var(--muted);}
+
+/* Footer */
+.foot{background:#111110;color:rgba(241,236,227,.8);padding:36px 0 28px;font-size:.79rem;line-height:1.7;}
+.foot__top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 28px;padding-bottom:22px;border-bottom:1px solid var(--line-dark);}
+.foot__brand{font-family:var(--display);font-size:2.1rem;letter-spacing:.2em;color:var(--cream);line-height:1;}
+.foot__brand small{display:block;margin-top:8px;font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--sand);}
+.foot__nav{display:flex;flex-wrap:wrap;gap:0 22px;}
+.foot__nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--cream);font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;}
+.foot__nav a:hover{color:var(--sand);}
+.foot__legal{display:grid;gap:8px;padding-top:18px;}
+.foot__legal strong{color:var(--cream);}
+.foot__legal a{color:var(--sand);}
+.foot__sig{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;padding-top:8px;color:rgba(241,236,227,.62);}
+
+/* Mobile menu */
+dialog.mobile-menu{width:100%;max-width:430px;height:100%;max-height:100%;margin:0 0 0 auto;padding:0;border:0;background:var(--paper);color:var(--ink);}
+dialog.mobile-menu::backdrop{background:rgba(10,10,9,.66);}
+.mm-in{display:flex;flex-direction:column;min-height:100%;padding:18px 20px 26px;}
+.mm-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--ink);}
+.mm-close{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 16px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;}
+.mm-nav{display:grid;gap:0;padding:16px 0;flex:1;}
+.mm-nav a{display:flex;align-items:center;justify-content:space-between;min-height:60px;border-bottom:1px solid var(--line);font-family:var(--display);font-size:1.75rem;color:var(--ink);text-decoration:none;}
+.mm-nav a small{font-family:var(--sans);font-size:.64rem;font-weight:600;letter-spacing:.18em;color:var(--bronze);}
+.mm-foot{display:grid;gap:10px;padding-top:10px;}
+.mm-foot .btn{width:100%;}
+.mm-foot p{font-size:.82rem;line-height:1.7;color:var(--muted);}
+.mm-foot p a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);overflow-wrap:anywhere;}
+
+@media (max-width:1020px){
+  .manifesto__grid,.works__head,.services__grid,.booking__grid{grid-template-columns:1fr;}
+  .hero__media{min-height:clamp(500px,68vh,640px);}
+  .works__head p{max-width:58ch;}
+  .site-nav{display:none;}
+  .menu-btn{display:inline-flex;flex-direction:column;justify-content:center;gap:0;}
+}
+@media (max-width:760px){
+  .works__grid{grid-template-columns:1fr;gap:34px;}
+  .details__grid{grid-template-columns:1fr;}
+  .detail--tall img{aspect-ratio:4/3;}
+  .details__side{grid-template-columns:1fr 1fr;}
+  .details__side .detail--wide{grid-column:1/-1;}
+  .hero__content{padding-inline:20px;}
+  .hero__media{min-height:560px;}
+  .hero h1{font-size:clamp(2.45rem,10vw,3.3rem);}
+  .hero__actions .btn{flex:1 1 auto;}
+  .wrap{width:min(100% - 32px,var(--wrap));}
+  .sect-head,.works__head{display:block;}
+  .works__head p{margin-top:14px;}
+  .booking,.works,.details,.services{padding-block:56px;}
+}
+@media (max-width:520px){
+  .form-grid{grid-template-columns:1fr;}
+  .hero__media{min-height:600px;}
+  .hero__actions{gap:8px;}
+  .hero__actions .btn{width:100%;}
+  .details__side{grid-template-columns:1fr;}
+  .details__side .detail:not(.detail--wide) img{aspect-ratio:4/3;}
+  .btn{padding-inline:18px;font-size:.72rem;}
+  .demo-bar{font-size:.69rem;padding:8px 12px;}
+  .brand strong{font-size:1.7rem;}
+  .service-list li{grid-template-columns:42px minmax(0,1fr);gap:10px;}
+  .work figcaption{grid-template-columns:1fr;gap:4px;}
+  .work__no{padding-top:0;}
+  .b-steps li{grid-template-columns:36px minmax(0,1fr);gap:10px;}
+}
+@media (max-width:360px){
+  .hero__media{min-height:620px;}
+  .hero h1{font-size:2.2rem;}
+  .brand strong{font-size:1.52rem;letter-spacing:.14em;}
+  .works__grid{gap:28px;}
+  .manifesto__title{font-size:1.75rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation:none !important;transition:none !important;}
+}
+</style>
+</head>
+<body id="atas">
+<a class="skip" href="#main">Langsung ke konten utama</a>
+
+<div class="demo-bar" role="note" aria-label="Pemberitahuan demo">
+  <strong>DEMO</strong>
+  <span>Concept demo, not the official website of GARIS Decoration.</span>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#atas">
+      <strong>GARIS</strong>
+      <small>Decoration · Bandung</small>
+    </a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a href="#karya">Karya</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#booking">Booking</a>
+      <a href="#kontak">Kontak</a>
+      <a class="nav-cta" href="#booking">Ajukan Booking</a>
+    </nav>
+    <button class="menu-btn" id="menu-open" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <i aria-hidden="true"></i><i aria-hidden="true"></i>
+      <span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__media">
+        <img src="assets/hero.webp" width="1400" height="791" alt="Dekorasi pelaminan pernikahan Dhea dan Aldoni dengan bunga merah muda, putih, dan krem di atas sofa panjang" fetchpriority="high" decoding="async">
+        <div class="hero__content">
+          <p class="kicker kicker--light">The Best Solution for Your Wedding · Bandung</p>
+          <h1 id="hero-title">Dekorasi untuk hari yang tak terulang.</h1>
+          <p class="hero__lead">GARIS Decoration merangkai pelaminan, instalasi bunga, dan detail ruang untuk pernikahan di Bandung — dengan garis yang bersih dan warna yang hangat.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="#karya">Lihat portofolio</a>
+            <a class="btn btn--ghost" href="#booking">Ajukan booking <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <a class="hero__scroll" href="#karya">Gulir untuk melihat karya <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifesto" aria-label="Tentang singkat GARIS Decoration">
+    <div class="wrap manifesto__grid">
+      <div>
+        <p class="manifesto__title">“The Best Solution for Your <em>Wedding</em>.”</p>
+        <p class="manifesto__meta">Bio Instagram @garisdecor · #momentsinmemory</p>
+      </div>
+      <div class="manifesto__copy">
+        <p>GARIS Decoration adalah jasa dekorasi pernikahan asal Bandung. Dokumentasi yang dibagikan di Instagram memperlihatkan pekerjaan kami di pelaminan, lorong, meja tamu, sampai dekorasi ruang terbuka.</p>
+        <p>Kami percaya dekorasi yang baik tidak berebut perhatian dengan pasangan. Ia menyiapkan ruang, lalu membiarkan momen yang paling berharga mengisi ruang itu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="karya" aria-labelledby="karya-title">
+    <div class="wrap">
+      <div class="works__head">
+        <div>
+          <p class="kicker">Portofolio terpilih</p>
+          <h2 class="h2" id="karya-title">Karya yang menjadi latar cerita.</h2>
+        </div>
+        <p>Empat pernikahan yang dokumentasinya dibagikan GARIS di Instagram. Nama pasangan, venue, dan vendor dikutip dari caption @garisdecor agar calon klien bisa melihat konteks setiap karya.</p>
+      </div>
+
+      <div class="works__grid">
+        <figure class="work">
+          <div class="work__linkwrap">
+            <img src="assets/karya-dhea.webp" width="1000" height="1000" alt="Cermin besar bertuliskan Dhea dan Aldoni dikelilingi bunga merah muda dan putih" decoding="async">
+          </div>
+          <figcaption>
+            <span class="work__no">01</span>
+            <div>
+              <h3>Dhea &amp; Aldoni</h3>
+              <p>Venue @sukajadiorchidhuis · WO @greenside.weddingorganizer</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <div class="work__linkwrap">
+            <img src="assets/karya-safira.webp" width="1000" height="1000" alt="Lorong masuk berhias draping krem dan lampu gantung menuju pelaminan Safira dan Iqbal" decoding="async">
+          </div>
+          <figcaption>
+            <span class="work__no">02</span>
+            <div>
+              <h3>Safira &amp; Iqbal</h3>
+              <p>WO @sedapweddingplanner · Foto @deisaproject</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <div class="work__linkwrap">
+            <img src="assets/karya-natasha.webp" width="960" height="727" alt="Pelaminan putih dengan monogram Natasha dan Yogi serta rangkaian bunga putih di kedua sisi" decoding="async">
+          </div>
+          <figcaption>
+            <span class="work__no">03</span>
+            <div>
+              <h3>Natasha &amp; Yogi</h3>
+              <p>WO @oksana_woid</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <div class="work__linkwrap">
+            <img src="assets/karya-resha.webp" width="960" height="693" alt="Dekorasi gapura luar ruang dengan draping krem, bunga putih, dan monogram R untuk Resha dan Rinaldi" decoding="async">
+          </div>
+          <figcaption>
+            <span class="work__no">04</span>
+            <div>
+              <h3>Resha &amp; Rinaldi</h3>
+              <p>WO @mavishaweddingplanner · Venue @coffeegardenpondok</p>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="works__note">Diambil dari postingan Instagram @garisdecor per 20 Desember 2026. Foto karya Safira &amp; Iqbal memuat kredit fotografer @deisaproject.</p>
+    </div>
+  </section>
+
+  <section class="details" aria-labelledby="detail-title">
+    <div class="wrap">
+      <div class="details__head">
+        <div>
+          <p class="kicker kicker--light">Detail yang dirangkai</p>
+          <h2 class="h2" id="detail-title">Satu ruang, banyak garis.</h2>
+        </div>
+        <p>Dari dinding bunga sampai centerpiece meja, setiap bagian disusun untuk terlihat utuh — baik di foto maupun saat tamu masuk ke ruangan.</p>
+      </div>
+      <div class="details__grid">
+        <figure class="detail detail--tall">
+          <img src="assets/detail-bunga.webp" width="800" height="1089" alt="Instalasi bunga putih dan hijau di atas pelaminan dengan monogram Natasha dan Yogi" decoding="async">
+          <figcaption>Instalasi bunga putih <span>Natasha &amp; Yogi</span></figcaption>
+        </figure>
+        <div class="details__side">
+          <figure class="detail detail--wide">
+            <img src="assets/detail-meja.webp" width="1100" height="619" alt="Meja pengantin berlapis taplak putih dengan centerpiece bunga putih dan krem" decoding="async">
+            <figcaption>Penataan meja &amp; centerpiece <span>Safira &amp; Iqbal</span></figcaption>
+          </figure>
+          <figure class="detail">
+            <img src="assets/detail-lorong.webp" width="900" height="900" alt="Lorong masuk berhias bunga putih dan dedaunan menuju area resepsi" decoding="async">
+            <figcaption>Lorong &amp; aisle <span>Resha &amp; Rinaldi</span></figcaption>
+          </figure>
+          <figure class="detail">
+            <img src="assets/detail-hall.webp" width="1200" height="678" alt="Pandangan luas ruang resepsi dengan deretan dekorasi bunga dan lampu" decoding="async">
+            <figcaption>Ruang resepsi <span>Safira &amp; Iqbal</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="layanan" aria-labelledby="layanan-title">
+    <div class="wrap">
+      <div class="services__grid">
+        <div class="services__intro">
+          <p class="kicker">Yang kami kerjakan</p>
+          <h2 class="h2" id="layanan-title">Satu tim untuk seluruh detail ruang.</h2>
+          <p>Daftar ini disusun dari dokumentasi karya yang dibagikan GARIS di Instagram dan profil Bridestory. Cakupan pekerjaan menyesuaikan venue, konsep, dan kebutuhan acara.</p>
+          <a class="services__note" href="#booking">Minta pricelist &amp; cek tanggal <span aria-hidden="true">&nbsp;→</span></a>
+        </div>
+        <div>
+          <ol class="service-list">
+            <li>
+              <b aria-hidden="true">01</b>
+              <div>
+                <h3>Pelaminan &amp; backdrop</h3>
+                <p>Dinding bunga, draping kain, panel lengkung, dan monogram nama pasangan sebagai titik utama ruangan.</p>
+              </div>
+            </li>
+            <li>
+              <b aria-hidden="true">02</b>
+              <div>
+                <h3>Instalasi bunga</h3>
+                <p>Rangkaian bunga segar di pelaminan, area akad, gantungan lampu, dan sudut foto.</p>
+              </div>
+            </li>
+            <li>
+              <b aria-hidden="true">03</b>
+              <div>
+                <h3>Meja &amp; area tamu</h3>
+                <p>Centerpiece, penataan meja pengantin, dekorasi kursi, dan lanskap meja tamu.</p>
+              </div>
+            </li>
+            <li>
+              <b aria-hidden="true">04</b>
+              <div>
+                <h3>Lorong &amp; area outdoor</h3>
+                <p>Aisle, gapura, dan dekorasi ruang terbuka seperti yang terlihat di dokumentasi karya kami.</p>
+              </div>
+            </li>
+          </ol>
+          <p class="scope">Cakupan acara: pernikahan, akad, engagement, dan acara intim. Area layanan: Bandung Raya; layanan di luar Bandung Raya dikenakan biaya transport. Pengantaran, pemasangan, dan bongkar sudah termasuk — mengikuti informasi profil Bridestory GARIS Decoration (diakses 1 Januari 2027).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="booking" aria-labelledby="booking-title">
+    <div class="wrap booking__grid">
+      <div class="booking__copy">
+        <p class="kicker">Inquiry booking</p>
+        <h2 class="h2" id="booking-title">Ceritakan rencana hari Anda.</h2>
+        <p>Kirim tanggal, venue, dan referensi yang Anda bayangkan. Formulir di samping menyiapkan draf email ke GARIS Decoration — Anda tetap mengirimnya sendiri dari aplikasi email. Pengantaran, pemasangan, dan bongkar sudah termasuk dalam layanan.</p>
+        <ol class="b-steps">
+          <li>
+            <b aria-hidden="true">1</b>
+            <div>
+              <h3>Siapkan tanggal &amp; venue</h3>
+              <p>Jika sudah ada, sertakan perkiraan jumlah tamu dan referensi warna atau konsep.</p>
+            </div>
+          </li>
+          <li>
+            <b aria-hidden="true">2</b>
+            <div>
+              <h3>Kirim inquiry</h3>
+              <p>Gunakan formulir ini, atau hubungi lewat email, Bridestory, dan DM Instagram @garisdecor.</p>
+            </div>
+          </li>
+          <li>
+            <b aria-hidden="true">3</b>
+            <div>
+              <h3>Diskusi konsep &amp; penawaran</h3>
+              <p>Balasan berisi penyesuaian konsep dan penawaran mengikuti venue serta kebutuhan acara Anda.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="b-contact" id="kontak">
+          <strong>Kontak resmi GARIS Decoration</strong>
+          Email: <a href="mailto:garisdecor@gmail.com">garisdecor@gmail.com</a><br>
+          Bridestory: <a href="https://www.bridestory.com/id/garis-decoration" target="_blank" rel="noopener">bridestory.com/id/garis-decoration ↗</a><br>
+          Instagram: <a href="https://www.instagram.com/garisdecor/" target="_blank" rel="noopener">@garisdecor ↗</a>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Formulir inquiry</h3>
+        <p>Isi detail acara Anda. Halaman ini hanya menyusun draf email yang bisa Anda periksa sebelum dikirim.</p>
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="b-nama">Nama</label>
+              <input id="b-nama" name="nama" type="text" autocomplete="name" required placeholder="Nama Anda">
+            </div>
+            <div class="field">
+              <label for="b-tanggal">Tanggal acara</label>
+              <input id="b-tanggal" name="tanggal" type="date" required>
+            </div>
+            <div class="field">
+              <label for="b-venue">Venue / kota</label>
+              <input id="b-venue" name="venue" type="text" required placeholder="Contoh: Bandung, Gedung / hotel">
+            </div>
+            <div class="field">
+              <label for="b-kategori">Jenis acara</label>
+              <select id="b-kategori" name="kategori" required>
+                <option value="Pernikahan / resepsi">Pernikahan / resepsi</option>
+                <option value="Akad nikah">Akad nikah</option>
+                <option value="Engagement">Engagement</option>
+                <option value="Acara intim">Acara intim</option>
+                <option value="Belum tahu / mau konsultasi">Belum tahu / mau konsultasi</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="b-wo">Wedding organizer <small>(opsional)</small></label>
+              <input id="b-wo" name="wo" type="text" placeholder="Nama WO, bila sudah ada">
+            </div>
+            <div class="field field--full">
+              <label for="b-pesan">Konsep / kebutuhan <small>(opsional)</small></label>
+              <textarea id="b-pesan" name="pesan" rows="4" placeholder="Warna favorit, referensi dekorasi, perkiraan tamu, budget…"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn--dark" type="submit">Susun draf email <span class="arrow" aria-hidden="true">→</span></button>
+            <a class="form-direct" href="mailto:garisdecor@gmail.com?subject=Inquiry%20Booking%20Dekorasi">Atau buka email langsung ↗</a>
+          </div>
+        </form>
+
+        <div class="booking-result" id="booking-result" hidden>
+          <h4 id="booking-result-title" tabindex="-1">Draf email siap diperiksa</h4>
+          <p class="booking-preview" id="booking-preview"></p>
+          <div class="result-actions">
+            <a class="btn btn--dark" id="mail-link" href="mailto:garisdecor@gmail.com">Buka aplikasi email <span class="arrow" aria-hidden="true">↗</span></a>
+            <button class="copy-btn" id="copy-booking" type="button">Salin draf</button>
+          </div>
+          <p class="copy-status" id="copy-booking-status" role="status" aria-live="polite"></p>
+        </div>
+        <p class="form-note">Form ini tidak mengirim data ke server. Draf email hanya disusun di browser Anda dan dikirim melalui aplikasi email yang Anda pakai. Tujuan email: garisdecor@gmail.com.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <span class="foot__brand">GARIS<small>Decoration · Bandung</small></span>
+      <nav class="foot__nav" aria-label="Navigasi footer">
+        <a href="#karya">Karya</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#booking">Booking</a>
+        <a href="https://www.instagram.com/garisdecor/" target="_blank" rel="noopener">@garisdecor ↗</a>
+        <a href="https://www.bridestory.com/id/garis-decoration" target="_blank" rel="noopener">Bridestory ↗</a>
+      </nav>
+    </div>
+    <div class="foot__legal">
+      <p><strong>Concept demo, not the official website of GARIS Decoration.</strong> Halaman ini adalah contoh desain yang dibuat Kresna Studio dan tidak terafiliasi dengan GARIS Decoration. Konsep demo, bukan situs resmi GARIS Decoration.</p>
+      <p>Data karya, nama pasangan, vendor, dan kontak bersumber dari profil serta caption publik Instagram <a href="https://www.instagram.com/garisdecor/" target="_blank" rel="noopener">@garisdecor</a> dan profil Bridestory <a href="https://www.bridestory.com/id/garis-decoration" target="_blank" rel="noopener">GARIS Decoration</a>, diakses 1 Januari 2027. Foto: arsip Instagram @garisdecor; foto karya Safira &amp; Iqbal oleh @deisaproject.</p>
+      <p class="foot__sig"><span>© 2027 Konsep oleh Kresna Studio.</span><span>Bukan situs resmi GARIS Decoration.</span></p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="mobile-menu" id="mobile-menu" aria-label="Menu navigasi utama">
+  <div class="mm-in">
+    <div class="mm-top">
+      <span class="brand" aria-hidden="true"><strong>GARIS</strong><small>Decoration · Bandung</small></span>
+      <button class="mm-close" id="menu-close" type="button">Tutup <span aria-hidden="true">×</span></button>
+    </div>
+    <nav class="mm-nav" aria-label="Navigasi mobile">
+      <a href="#karya">Karya <small>01</small></a>
+      <a href="#layanan">Layanan <small>02</small></a>
+      <a href="#booking">Booking <small>03</small></a>
+      <a href="#kontak">Kontak <small>04</small></a>
+    </nav>
+    <div class="mm-foot">
+      <a class="btn btn--dark" href="#booking">Ajukan booking</a>
+      <p><a href="mailto:garisdecor@gmail.com">garisdecor@gmail.com</a><br>
+      <a href="https://www.bridestory.com/id/garis-decoration" target="_blank" rel="noopener">bridestory.com/id/garis-decoration ↗</a></p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg = document.getElementById('mobile-menu');
+  var openBtn = document.getElementById('menu-open');
+  var closeBtn = document.getElementById('menu-close');
+  function openMenu(){
+    if (!dlg.showModal) { dlg.setAttribute('open',''); }
+    else if (!dlg.open) { dlg.showModal(); }
+    openBtn.setAttribute('aria-expanded','true');
+    closeBtn.focus();
+  }
+  function closeMenu(){
+    if (dlg.open) { dlg.close(); }
+    openBtn.setAttribute('aria-expanded','false');
+    openBtn.focus();
+  }
+  openBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  dlg.addEventListener('click', function(e){ if (e.target === dlg) closeMenu(); });
+  dlg.addEventListener('close', function(){ openBtn.setAttribute('aria-expanded','false'); });
+  dlg.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ if (dlg.open) dlg.close(); }); });
+
+  var form = document.getElementById('booking-form');
+  var result = document.getElementById('booking-result');
+  var preview = document.getElementById('booking-preview');
+  var mailLink = document.getElementById('mail-link');
+  var title = document.getElementById('booking-result-title');
+  var copyBtn = document.getElementById('copy-booking');
+  var copyStatus = document.getElementById('copy-booking-status');
+  var TO = 'garisdecor@gmail.com';
+
+  function formatDate(value){
+    if (!value) return '-';
+    var d = new Date(value + 'T00:00:00');
+    if (isNaN(d.getTime())) return value;
+    try { return new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d); }
+    catch(e){ return value; }
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var nama = document.getElementById('b-nama').value.trim();
+    var tanggal = formatDate(document.getElementById('b-tanggal').value);
+    var venue = document.getElementById('b-venue').value.trim();
+    var kategori = document.getElementById('b-kategori').value;
+    var wo = document.getElementById('b-wo').value.trim();
+    var pesan = document.getElementById('b-pesan').value.trim();
+    var subject = 'Inquiry Booking Dekorasi — ' + nama;
+    var body = 'Halo GARIS Decoration,\n\n' +
+      'Saya ingin bertanya tentang dekorasi untuk acara berikut:\n\n' +
+      'Nama: ' + nama + '\n' +
+      'Tanggal acara: ' + tanggal + '\n' +
+      'Venue / kota: ' + venue + '\n' +
+      'Jenis acara: ' + kategori +
+      (wo ? '\nWedding organizer: ' + wo : '') +
+      (pesan ? '\nKonsep / kebutuhan: ' + pesan : '') +
+      '\n\nMohon informasi pricelist dan ketersediaan tanggal. Terima kasih.';
+    preview.textContent = 'Kepada: ' + TO + '\nSubjek: ' + subject + '\n\n' + body;
+    mailLink.href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    result.hidden = false;
+    copyStatus.textContent = '';
+    copyBtn.textContent = 'Salin draf';
+    title.focus();
+  });
+
+  copyBtn.addEventListener('click', function(){
+    var text = preview.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        copyBtn.textContent = 'Draf tersalin';
+        copyStatus.textContent = 'Draf sudah ada di clipboard. Tempel di email Anda.';
+      }).catch(function(){
+        copyStatus.textContent = 'Clipboard tidak tersedia — salin manual dari kotak draf di atas.';
+      });
+    } else {
+      copyStatus.textContent = 'Clipboard tidak tersedia — salin manual dari kotak draf di atas.';
+    }
+  });
+})();
+</script>
+</body>
+</html>
